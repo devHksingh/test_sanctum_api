@@ -46,7 +46,7 @@ class AuthController extends Controller
         $validateUser = Validator::make(
             $request->all(),
             [
-                'name' => 'required',
+                // 'name' => 'required',
                 'email'=> 'required|email',
                 'password' => 'required|string'
             ]
