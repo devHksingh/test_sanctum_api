@@ -152,6 +152,7 @@ class AuthController extends Controller
                 'status' => true,
                 'message' => 'User Logged In Successfully',
                 'access_token' => $token,
+                "user" => $user,
                 'token_type' => 'bearer',
             ], 200);
         }else{

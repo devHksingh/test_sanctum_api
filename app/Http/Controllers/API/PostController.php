@@ -66,6 +66,7 @@ class PostController extends Controller
             $file->move(public_path('/uploads'), $filename);
             $post->image = $filename;
         }
+        // save post
         $post->save();
 
         return response()->json([
